@@ -1,3 +1,13 @@
+///  make the game little bit more stable and also 
+// improve the control of dashes and ball already fall...
+// give some time to stat the game.... also put the start button as well.. to start the game...
+
+//above are the improvement need to be implemented 
+
+// also make / improve the user interface of the application and make sure it should fit perfectly... and light background..
+
+
+
 // Basic Game Setup
 const canvas = document.getElementById('gameCanvas');
 const ctx = canvas.getContext('2d');
@@ -26,6 +36,7 @@ const ball = {
     color: '#f8b500'
 };
 
+// 
 // Input Handling
 const keys = {};
 window.addEventListener('keydown', (e) => keys[e.key] = true);
